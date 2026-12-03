@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+
+  <!-- The host is the only project that knows every module. -->
+  <ItemGroup>
+    <ProjectReference Include="..\Betty.Betting\Betty.Betting.csproj" />
+    <ProjectReference Include="..\Betty.Game\Betty.Game.csproj" />
+    <ProjectReference Include="..\Betty.Messaging\Betty.Messaging.csproj" />
+    <ProjectReference Include="..\Betty.Wallet\Betty.Wallet.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="appsettings.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Betty.ConsoleApp.Tests" />
+  </ItemGroup>
+
+</Project>

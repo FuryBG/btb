@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- No project references, on purpose: the wallet can be taken out and used on its own. -->
+
+  <ItemGroup>
+    <!-- for the background service that retries the outbox -->
+    <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Logging" />
+    <PackageReference Include="Microsoft.Extensions.Options.ConfigurationExtensions" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Betty.Wallet.Tests" />
+  </ItemGroup>
+
+</Project>

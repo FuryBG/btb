@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Betting is the one library that knows both the game and the wallet: connecting them is its job. -->
+  <ItemGroup>
+    <ProjectReference Include="..\Betty.Game\Betty.Game.csproj" />
+    <ProjectReference Include="..\Betty.Wallet\Betty.Wallet.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Betty.Betting.Tests" />
+  </ItemGroup>
+
+</Project>

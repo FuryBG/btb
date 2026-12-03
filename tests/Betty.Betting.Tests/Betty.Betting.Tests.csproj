@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Only betting is referenced. Most tests use fakes of the wallet and the game; the wallet itself comes along through betting. -->
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Betty.Betting\Betty.Betting.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Configuration" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" />
+  </ItemGroup>
+
+</Project>

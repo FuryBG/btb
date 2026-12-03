@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Betty.Betting/Betty.Betting.csproj" />
+    <Project Path="src/Betty.ConsoleApp/Betty.ConsoleApp.csproj" />
+    <Project Path="src/Betty.Game/Betty.Game.csproj" />
+    <Project Path="src/Betty.Messaging/Betty.Messaging.csproj" />
+    <Project Path="src/Betty.Wallet/Betty.Wallet.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Betty.Betting.Tests/Betty.Betting.Tests.csproj" />
+    <Project Path="tests/Betty.ConsoleApp.Tests/Betty.ConsoleApp.Tests.csproj" />
+    <Project Path="tests/Betty.Game.Tests/Betty.Game.Tests.csproj" />
+    <Project Path="tests/Betty.Messaging.Tests/Betty.Messaging.Tests.csproj" />
+    <Project Path="tests/Betty.Wallet.Tests/Betty.Wallet.Tests.csproj" />
+  </Folder>
+</Solution>

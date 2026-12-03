@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Betty.ConsoleApp\Betty.ConsoleApp.csproj" />
+  </ItemGroup>
+
+</Project>
